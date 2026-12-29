@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notion Homepage</title>
+    <link rel="stylesheet" href="/Pages/CSS/style-notion.css" />
+  </head>
+  <body>
+    <div class="workspace">
+      <aside class="Side-boundary">
+        <section class="two-column-layout">
+          <img src="/images2/lamp-desk.svg" alt="Workplace tag" />
+          <div>
+            <h3>Workspace</h3>
+          </div>
+        </section>
+
+        <section class="search">
+          <img src="/images2/search.svg" />
+          <label for="sidebar-search">Search</label>
+          <input type="search" placeholder="K" id="sidebar-search" />
+        </section>
+
+        <nav>
+        <section title="favourite box" class="Navigation-box">
+          <p class="sidebar-label">Favourite</p>
+
+          <ul>
+            <li>
+              <a href="#">
+                <div title="Dashboard" class="two-column-layout">
+                  <img src="/images2/layout-dashboard.svg" alt="" />
+                  <span>Dashboard</span>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <div title="Resources" class="two-column-layout">
+                  <img src="/images2/book-open-text.svg" alt="" />
+                  <span>Resources</span>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="Navigation-box">
+          <p class="sidebar-label">Private</p>
+
+          <ul>
+            <li>
+              <a href="#">
+                <div class="two-column-layout">
+                  <img src="/images2/notebook.svg" alt="" />
+                  <span>Notes</span>
+                </div>
+              </a>
+            </li>
+
+            <li>
+              <a href="#">
+                <div class="two-column-layout">
+                  <img src="/images2/lightbulb.svg" alt="" />
+                  <p>Ideas</p>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </section>
+        </nav>
+
+        <section class="side-bar-footer">
+          <label class="theme-toggle">
+            <span>🌙</span>
+            <span>Dark mode</span>
+            <input type="checkbox" />
+          </label>
+        </section>
+      </aside>
+
+
+      <main class="main-class">
+        <section>
+          <header class="main_header">
+            <div class="header-left">
+              <span>
+                <a href="#">Workspace</a>
+              </span>
+             <span>/</span>
+              <span>Dashboard</span>
+            </div>
+            <div>
+              <button class="share">
+                <img src="/images2/share.svg" />
+                <span>Share</span>
+              </button>
+            </div>
+          </header>
+        </section>
+        <div>
+          <img class="bubble" src="/images2/Stars-image.png" />
+        </div>
+
+        <section>
+          <h2>My Study Dashboard</h2>
+          <div class="subtitle-row">
+            <input type="text" class="short-description" placeholder="Short description ...."/>
+            <span class="tag tag-productivity">productivity</span>
+            <span class="tag tag-study">study</span>
+          </div>
+        </section>
+
+        <section tile="Callout" class="Callout">
+          <img src="/images2/lightbulb.svg" />
+          <p>
+            <strong>Callout : </strong>
+            <input type="text" placeholder="short helpful message" />
+          </p>
+        </section>
+
+        <section>
+          <span class="today-task">Today</span>
+          <div>
+            <ul class="task-list">
+              <li class="task-row">
+                <div>
+                  <input type="checkbox" />
+                  <label>Revise CSS Grid</label>
+                </div>
+                <span class="tag tag-productivity">Study</span>
+              </li>
+              <li class="task-row">
+                <div>
+                  <input type="checkbox" />
+                  <label>Build sidebar</label>
+                </div>
+                <span class="tag tag-study">Project</span>
+              </li>
+              <li class="task-row">
+                <div>
+                  <input type="checkbox" />
+                  <label>Style task table</label>
+                </div>
+                <span class="tag tag-practice">Practice</span>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section>
+          <ul class="Details-sec">
+            <li>
+              <details>
+                <summary>Collapsive notes</summary>
+                <p>This is Collapsive notes section</p>
+              </details>
+            </li>
+            <li>
+              <details>
+                <summary>More details</summary>
+                <p>This is more deatils section</p>
+              </details>
+            </li>
+          </ul>
+        </section>
+
+        <section class="Bullets-sec">
+          <div tile="Goals" class="Res-Goals">
+            <div class="dotted">
+              <div class="goals-res">
+                <img src="/images2/goal.svg" />
+                <span>Goals</span>
+              </div>
+              <span>
+                <a href="#">...</a>
+              </span>
+            </div>
+            <ul>
+              <li>Finish the CSS layout module this week</li>
+              <li>Review flashcards for 15 minutes daily</li>
+              <li>Ship one small project every month</li>
+            </ul>
+          </div>
+
+          <div title="Resources" class="Res-Goals">
+            <div class="dotted">
+              <div class="goals-res">
+                <img src="/images2/bookmark.svg" />
+                <span>Resources</span>
+              </div>
+              <span>
+                <a href="#">...</a>
+              </span>
+            </div>
+            <ul>
+              <li>MDN — CSS Grid complete guide</li>
+              <li>Flexbox Froggy & Grid Garden practice</li>
+              <li>Frontend roadmap notes in Notion</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <span class="today-task">Tasks</span>
+          <div>
+            <table class="Tasks-Table">
+              <tr>
+                <th>Task</th>
+                <th>Status</th>
+                <th>Priority</th>
+                <th>Due</th>
+              </tr>
+              <tr>
+                <td>
+                  📋<input id="Task-input" type="text" placeholder="Task.." />
+                </td>
+                <td>
+                  <select>
+                    <option>Select</option>
+                    <option>In progress</option>
+                    <option>Not started</option>
+                    <option>Done</option>
+                  </select>
+                </td>
+                <td>
+                  <select>
+                    <option>Select</option>
+                    <option>High</option>
+                    <option>Medium</option>
+                    <option>Low</option>
+                  </select>
+                </td>
+                <td><input type="date" class="date-input" required /></td>
+              </tr>
+            </table>
+          </div>
+        </section>
+
+        <section></section>
+      </main>
+    </div>
+  </body>
+</html>
